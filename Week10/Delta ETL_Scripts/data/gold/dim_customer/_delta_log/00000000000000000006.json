@@ -1,0 +1,1 @@
+{"commitInfo":{"timestamp":1797493621843,"operation":"VACUUM END","operationParameters":{"status":"COMPLETED"},"readVersion":5,"isolationLevel":"SnapshotIsolation","isBlindAppend":true,"operationMetrics":{"numDeletedFiles":"0","numVacuumedDirectories":"1"},"engineInfo":"Apache-Spark/4.0.0 Delta-Lake/4.0.0","txnId":"18e028fc-2540-4e1e-8797-71c89bb7c38c"}}

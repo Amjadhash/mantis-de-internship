@@ -1,0 +1,6 @@
+{"product_id": 501, "product_name": "Laptop", "category": "Electronics", "price": 950.00}
+{"product_id": 502, "product_name": "Mouse", "category": "Electronics", "price": 25.50}
+{"product_id": 503, "product_name": "Desk Chair", "category": "Furniture", "price": 140.00}
+{"product_id": 504, "product_name": "Notebook", "category": "Stationery", "price": 4.75}
+{"product_id": null, "product_name": "Broken Row", "category": "Unknown", "price": 10.00}
+{"product_id": 505, "product_name": "Free Sample", "category": "Stationery", "price": -1.00}

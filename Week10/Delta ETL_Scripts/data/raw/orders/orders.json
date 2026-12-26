@@ -1,0 +1,5 @@
+{"order_id": 1001, "customer_id": 1, "product_id": 501, "quantity": 1, "order_date": "2026-12-01"}
+{"order_id": 1002, "customer_id": 1, "product_id": 502, "quantity": 2, "order_date": "2026-12-03"}
+{"order_id": 1003, "customer_id": 2, "product_id": 503, "quantity": 1, "order_date": "2026-12-05"}
+{"order_id": 1004, "customer_id": 2, "product_id": 504, "quantity": 10, "order_date": "2026-12-06"}
+{"order_id": 1005, "customer_id": 1, "product_id": 999, "quantity": 1, "order_date": "2026-12-07"}
